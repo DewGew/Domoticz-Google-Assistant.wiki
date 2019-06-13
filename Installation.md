@@ -49,3 +49,4 @@ SCENE_CONFIG = {
             'nicknames' : ['Test'] },    
 }
 ```
+[Next Setup Actions on Google](https://github.com/DewGew/Domoticz-Google-Assistant/wiki/Setup-Actions-on-Google)
