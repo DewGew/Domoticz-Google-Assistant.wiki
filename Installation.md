@@ -1,4 +1,3 @@
-## Installation with git
 NOTE: "${USER}" will automatically take your username. No need to change that. Just copy and paste.
 ```
 cd /home/${USER}/
