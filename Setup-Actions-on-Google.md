@@ -35,3 +35,5 @@
   - Change Token URL to `https://[YOUR REVERSE PROXY URL]/token` (replace with your actual URL).  
   - Do NOT check 'Google to transmit clientID and secret via HTTP basic auth header'.
   - Click 'Save' at the top right corner, then click 'Test' to generate a new draft version of the Test App.
+
+[Next Start server](https://github.com/DewGew/Domoticz-Google-Assistant/wiki/Start-server)
