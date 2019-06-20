@@ -10,3 +10,5 @@ python3 Domoticz-Google-Assistant
 - Tap Have something already set up?
 - Select your device app e.g: "[test]Your Appname"
 - Follow the steps to complete setup
+
+[Next Autorun at startup](https://github.com/DewGew/Domoticz-Google-Assistant/wiki/Run-as-service-for-autorun-at-startup)
