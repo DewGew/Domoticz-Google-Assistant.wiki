@@ -17,4 +17,4 @@ Domoticz-Google-Assistant delivers:
 
 Please feel free to modify it, extend and improve
 
-[Next Installation](https://github.com/DewGew/Domoticz-Google-Assistant/wiki/Installation)
+[Next Installation](https://github.com/DewGew/Domoticz-Google-Assistant/wiki/1._Installation)
