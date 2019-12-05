@@ -24,4 +24,4 @@ Domoticz-Google-Assistant delivers:
 Please feel free to modify it, extend and improve
 
 
-[Next Installation](1.-Installation)
+[Next Installation](1.-RPI Ubuntu Installation with autostart)
