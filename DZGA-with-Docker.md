@@ -7,9 +7,38 @@ cd /home/${USER}
 git clone https://github.com/DewGew/Domoticz-Google-Assistant
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
 ```
+After a few min dzga UI is reachable.
+
 Start/stop Domoticz-Google-Assistant docker server:
 
 ```
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml start
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
 ```
+Docker container will read the files in /home/${USER}/Domoticz-Google-Assistant/config folder
+
+## Docker on synology
+
+SSH onto your synology & login as user
+```bash
+cd /volume1/${USER}/
+git clone https://github.com/DewGew/Domoticz-Google-Assistant
+```
+Edit and change this in docker-compose.yaml:
+```pyhthon
+- /home/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
+```
+to:
+```pyhthon
+- /volume1/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
+```
+Start Domoticz-Google-Assistant docker server
+```
+docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
+```
+Start/stop Domoticz-Google-Assistant docker server:
+```
+docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml start
+docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
+```
+Docker container will read the files in /volume1/${USER}/Domoticz-Google-Assistant/Config folder
