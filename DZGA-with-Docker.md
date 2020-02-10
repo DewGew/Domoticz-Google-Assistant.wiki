@@ -1,5 +1,6 @@
-## Docker on Ubuntu/Raspberry Pi
-**Docker-compose is required**
+### Docker on Ubuntu/Raspberry Pi
+
+**[Docker compose](https://docs.docker.com/compose/install/) is required**
 
 Just open a terminal window and execute this command.
 ```
