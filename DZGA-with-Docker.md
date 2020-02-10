@@ -24,7 +24,11 @@ SSH onto your synology & login as user
 cd /volume1/${USER}/
 git clone https://github.com/DewGew/Domoticz-Google-Assistant
 ```
-Edit and change this in docker-compose.yaml:
+Edit docker-compose.yaml:
+```
+sudo nano /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml:
+```
+and change this:
 ```pyhthon
 - /home/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
 ```
