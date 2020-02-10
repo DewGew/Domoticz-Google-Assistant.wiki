@@ -1,0 +1,1 @@
+docker-compose -f Domoticz-Google-Assistant/docker-compose.yaml up -d
