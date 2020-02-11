@@ -16,7 +16,7 @@ Start/stop Domoticz-Google-Assistant docker server:
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml start
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
 ```
-Docker container will read the files in /home/${USER}/Domoticz-Google-Assistant/config folder
+Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
 
 ## Docker on synology
 
@@ -46,4 +46,4 @@ Start/stop Domoticz-Google-Assistant docker server:
 docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml start
 docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
 ```
-Docker container will read the files in /volume1/${USER}/Domoticz-Google-Assistant/Config folder
+Docker container will read the config files in /volume1/${USER}/Domoticz-Google-Assistant/Config folder
