@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/DewGew/Domoticz-Google-Assistant/master/dzga.png" alt="drawing" width="480"/>
+
 ### Welcome to the Domoticz-Google-Assistant wiki!
 
 Standalone implementation. It means that you can put this server wherever you want, even on another machine. You need to setup a project in Actions on Google Console. You find instructions below.
