@@ -47,3 +47,22 @@ docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml
 docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
 ```
 Docker container will read the config files in /volume1/${USER}/Domoticz-Google-Assistant/Config folder
+
+## docker-compose.yaml
+```
+version: '3'
+services:
+  dz-googleassistant:
+    image: dewgew/domoticz-google-assistant
+    container_name: domoticz-google-assistant
+    environment:
+      - PUID=1010
+      - PGID=1010
+    ports:
+      - 3030:3030
+    volumes:
+      - /home/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+```
