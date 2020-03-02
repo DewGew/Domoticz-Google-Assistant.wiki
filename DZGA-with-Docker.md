@@ -66,3 +66,40 @@ services:
       - /etc/localtime:/etc/localtime:ro
     restart: unless-stopped
 ```
+## General docker-compose.yml for Ansible:
+```
+---
+- hosts: all
+  vars:
+    data_directory: "/path/to/dzGA"
+    user_id: "1010"
+    group_id: "1010"
+    
+  tasks:
+  - name: Create dzGA Directories
+    file:
+      path: "{{ item }}"
+      state: directory
+      mode: 0640
+      owner: "{{ user_id }}"
+      group: "{{ group_id }}"
+    with_items:
+      - "{{ data_directory }}/config"
+    
+  - name: dzGA Docker Container
+    docker_container:
+      name: dzGA
+      image: dewgew/domoticz-google-assistant
+      pull: true
+      volumes:
+        - "{{ data_directory }}/config:/dzGA/config:rw"
+        - "/etc/timezone:/etc/timezone:ro"
+        - "/etc/localtime:/etc/localtime:ro"
+      ports:
+      - "3030:3030"
+      env:
+        PUID: "{{ user_id }}"
+        PGID: "{{ group_id }}"
+      restart_policy: unless-stopped
+      memory: 1g
+```
