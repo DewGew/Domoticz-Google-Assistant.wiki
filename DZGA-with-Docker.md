@@ -31,11 +31,11 @@ sudo nano /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml:
 ```
 and change this:
 ```pyhthon
-- /home/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
+- /home/${USER}/Domoticz-Google-Assistant/config:/config
 ```
 to:
 ```pyhthon
-- /volume1/${USER}/Domoticz-Google-Assistant/config:/dzGA/config
+- /volume1/${USER}/Domoticz-Google-Assistant/config:/config
 ```
 Start Domoticz-Google-Assistant docker server
 ```
