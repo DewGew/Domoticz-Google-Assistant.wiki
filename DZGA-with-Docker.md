@@ -5,7 +5,7 @@
 Just open a terminal window and execute this command.
 ```
 cd /home/${USER}
-git clone https://github.com/DewGew/Domoticz-Google-Assistant
+git clone https://github.com/DewGew/Domoticz-Google-Assistant -b docker --single-branch
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
 ```
 After a few min dzga UI is reachable.
@@ -23,7 +23,7 @@ Docker container will read the config files in /home/${USER}/Domoticz-Google-Ass
 SSH onto your synology & login as user
 ```bash
 cd /volume1/${USER}/
-git clone https://github.com/DewGew/Domoticz-Google-Assistant
+git clone https://github.com/DewGew/Domoticz-Google-Assistant -b docker --single-branch
 ```
 Edit docker-compose.yaml:
 ```
