@@ -74,6 +74,9 @@ Modify your NGINX config and replace the ssl lines with the following:
     ssl_certificate_key             /etc/letsencrypt/live/example.com/privkey.pem;
     add_header                      Strict-Transport-Security "max-age=31536000";
 ```
+## Open ports
+Assign port 443 and 80 to nginx server in your router.
+
 ## Create htpasswd for basic password authentication
 Change username to desired username and enter password when prompted:
 ```
