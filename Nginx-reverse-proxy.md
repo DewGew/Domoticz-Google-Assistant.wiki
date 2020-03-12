@@ -75,7 +75,7 @@ Modify your NGINX config and replace the ssl lines with the following:
     add_header                      Strict-Transport-Security "max-age=31536000";
 ```
 ## Open ports
-Assign port 443 and 80 to nginx server in your router.
+Assign port 443 and port 80 to nginx server in your router.
 
 ## Create htpasswd for basic password authentication
 Change username to desired username and enter password when prompted:
