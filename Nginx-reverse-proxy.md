@@ -78,6 +78,7 @@ Run the following command:
 ```bash
 sudo certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
 #change to match your address
+sudo service nginx restart
 ```
 Now you should reach your dzga at https://dzga.noip.com/settings
 
