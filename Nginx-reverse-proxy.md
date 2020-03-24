@@ -30,11 +30,11 @@ server {
         listen 443 ssl;
         listen [::]:443 ssl;
 
-        server_name dzga.example.com;
+        server_name dzga.noip.com;
 
         ssl_certificate /etc/letsencrypt/live/dzga.noip.com/fullchain.pem;
         ssl_certificate_key /etc/letsencrypt/live/dzga.noip.com/privkey.pem;
-
+        
         ssl on;
         ssl_session_cache  builtin:1000  shared:SSL:10m;
         ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
@@ -46,7 +46,7 @@ server {
                 proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header X-Scheme $scheme;
-                proxy_pass http://localhost:3030; # Ip to dzga
+                proxy_pass http://localhost:3030; #Local ipno to dzga
                 proxy_read_timeout  90;
         }
 }
@@ -97,7 +97,7 @@ location /domoticz {
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
       proxy_set_header X-Scheme $scheme; 
-      proxy_pass http://localhost:8080; # Ip no to domoticz
+      proxy_pass http://localhost:8080; #local ipno to domoticz
       proxy_read_timeout  90;
 }
 location /assistant {
@@ -106,7 +106,7 @@ location /assistant {
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
       proxy_set_header X-Scheme $scheme;
-      proxy_pass https://localhost:3030; # Ip to dzga
+      proxy_pass https://localhost:3030; #local ipno to dzga
       proxy_read_timeout  90;
 }
 ```
