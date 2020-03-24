@@ -7,8 +7,9 @@ sudo apt-get install nginx
 sudo service nginx start
 ```
 ### Domain
-Use your own domain or register dynamic dns .
-You can register to a dynamic DNS service like here: https://www.noip.com/.
+Use your own domain or register dynamic DNS service like https://www.noip.com/.
+
+Please make sure that your domain name was entered correctly and the DNS A/AAAA record for that domain contain the right IP address.
 
 _Change all **dzga.noip.com** below to match your address_
 
