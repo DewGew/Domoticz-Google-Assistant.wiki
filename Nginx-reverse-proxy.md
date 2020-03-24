@@ -4,51 +4,54 @@ NGINX is a highly configurable, lightweight, yet easily deployed webserver allow
 Installing NGINX using your Operating Systems package manager of choice is pretty straight forward. For Debian Linux it is a simple 
 ```
 sudo apt-get install nginx
+sudo service nginx start
 ```
+## Register dynamic dns
+Register to a dynamic DNS service like here: https://www.noip.com/. _Change **dzga.noip.com** below to match your address_
+
+## Open ports in your router
+Assign port 443 and port 80 to nginx server in your router.
+
+## Configuration
 Once NGINX is installed you will need to modify the configuration file. For Debian Linux the config is located at /etc/nginx/sites-enabled/default
 ```
 server {
     listen 80;
     listen [::]:80;
-    server_name seatrips.example.com;
+    server_name dzga.noip.com;
     return 301 https://$server_name$request_uri;
 }
 
-upstream websocket {
-    server localhost:3030;
-}
-
 server {
-    listen 443 ssl;
-    listen [::]:443 ssl;
-    root /var/www/html;
+        listen 443 ssl;
+        listen [::]:443 ssl;
 
-    ssl_certificate /etc/nginx/ssl/nginx.crt;
-    ssl_certificate_key /etc/nginx/ssl/nginx.key;    
+        server_name dzga.example.com;
 
-    location / {
-            proxy_buffers 8 32k;
-            proxy_buffer_size 64k;
+        ssl_certificate /etc/letsencrypt/live/dzga.noip.com/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/dzga.noip.com/privkey.pem;
 
-            proxy_pass http://websocket;
-            proxy_set_header X-Real-IP $remote_addr;
-            proxy_set_header Host $http_host;
-            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header X-NginX-Proxy true;
+        ssl on;
+        ssl_session_cache  builtin:1000  shared:SSL:10m;
+        ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
+        ssl_prefer_server_ciphers on;
 
-            proxy_http_version 1.1;
-            proxy_set_header Upgrade $http_upgrade;
-            proxy_set_header Connection "upgrade";
-
-            proxy_read_timeout 86400s;
-            proxy_send_timeout 86400s;
-
-            auth_basic "Restricted Content";
-            auth_basic_user_file /etc/nginx/.htpasswd;
-    }
+        location / {
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Scheme $scheme;
+                proxy_pass http://localhost:3030;
+                proxy_read_timeout  90;
+        }
 }
-```
 
+```
+Restart server
+```
+sudo service nginx restart
+```
 ## Obtaining a SSL certificate 
 Your OS may or may not ship with openssl preinstalled. In the case it doesn't, simply install openssl using your package manager of choice. eg: sudo apt-get install openssl.
 
@@ -66,19 +69,6 @@ sudo apt-get install certbot
 ```
 Run the following command:
 ```
-certbot certonly --standalone -d example.com -d seatrips.example.com
+certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
 ```
-Modify your NGINX config and replace the ssl lines with the following:
-```
- ssl_certificate                 /etc/letsencrypt/live/example.com/fullchain.pem;
-    ssl_certificate_key             /etc/letsencrypt/live/example.com/privkey.pem;
-    add_header                      Strict-Transport-Security "max-age=31536000";
-```
-## Open ports
-Assign port 443 and port 80 to nginx server in your router.
-
-## Create htpasswd for basic password authentication
-Change username to desired username and enter password when prompted:
-```
-printf "username:`openssl passwd -apr1`\n" >> /etc/nginx/.htpasswd
-```
+Now you should reach your dzga at https://dzga.noip.com/settings
