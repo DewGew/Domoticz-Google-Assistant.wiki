@@ -6,8 +6,11 @@ Installing NGINX using your Operating Systems package manager of choice is prett
 sudo apt-get install nginx
 sudo service nginx start
 ```
-## Register dynamic dns
-Register to a dynamic DNS service like here: https://www.noip.com/. _Change all **dzga.noip.com** below to match your address_
+## Domain
+Use your own domain or register dynamic dns .
+You can register to a dynamic DNS service like here: https://www.noip.com/.
+
+_Change all **dzga.noip.com** below to match your address_
 
 ## Open ports in your router
 Assign port 443 and port 80 to nginx server in your router.
