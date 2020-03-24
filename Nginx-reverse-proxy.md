@@ -23,6 +23,7 @@ server {
     listen 80;
     listen [::]:80;
     server_name dzga.noip.com;
+    #change to match your address
     return 301 https://$server_name$request_uri;
 }
 
@@ -31,10 +32,12 @@ server {
         listen [::]:443 ssl;
 
         server_name dzga.noip.com;
+        #change to match your address
 
         ssl_certificate /etc/letsencrypt/live/dzga.noip.com/fullchain.pem;
+        #change to match your address
         ssl_certificate_key /etc/letsencrypt/live/dzga.noip.com/privkey.pem;
-        
+        #change to match your address
         ssl on;
         ssl_session_cache  builtin:1000  shared:SSL:10m;
         ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
@@ -62,18 +65,19 @@ Your OS may or may not ship with openssl preinstalled. In the case it doesn't, s
 Below you can choose between creating a self signed certificate useful if you do not have a fqdn (fully qualified domain name), or if you by chance do have a fqdn you can use certbot to obtain a Let's Encrypt CA signed certificate.
 
 ### To create a self signed certificate:
-```
+```bash
 sudo mkdir /etc/nginx/ssl
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
 ```
 ### To obtain a Let's Encrypt CA signed certificate: 
 Install certbot, a client to obtain signed ssl certificates for your domain.
-```
+```bash
 sudo apt-get install certbot
 ```
 Run the following command:
-```
+```bash
 sudo certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
+#change to match your address
 ```
 Now you should reach your dzga at https://dzga.noip.com/settings
 
