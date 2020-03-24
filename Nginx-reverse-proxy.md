@@ -6,16 +6,16 @@ Installing NGINX using your Operating Systems package manager of choice is prett
 sudo apt-get install nginx
 sudo service nginx start
 ```
-## Domain
+### Domain
 Use your own domain or register dynamic dns .
 You can register to a dynamic DNS service like here: https://www.noip.com/.
 
 _Change all **dzga.noip.com** below to match your address_
 
-## Open ports in your router
+### Open ports in your router
 Assign port 443 and port 80 to nginx server in your router.
 
-## Configuration
+### Configuration
 Once NGINX is installed you will need to modify the configuration file. For Debian Linux the config is located at /etc/nginx/sites-enabled/default
 ```bash
 server {
