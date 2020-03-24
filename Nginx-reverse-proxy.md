@@ -14,7 +14,7 @@ Assign port 443 and port 80 to nginx server in your router.
 
 ## Configuration
 Once NGINX is installed you will need to modify the configuration file. For Debian Linux the config is located at /etc/nginx/sites-enabled/default
-```
+```bash
 server {
     listen 80;
     listen [::]:80;
@@ -42,7 +42,7 @@ server {
                 proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header X-Scheme $scheme;
-                proxy_pass http://localhost:3030;
+                proxy_pass http://localhost:3030; # Ip to dzga
                 proxy_read_timeout  90;
         }
 }
@@ -69,6 +69,40 @@ sudo apt-get install certbot
 ```
 Run the following command:
 ```
-certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
+sudo certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
 ```
 Now you should reach your dzga at https://dzga.noip.com/settings
+
+## Additional settings
+If you want same certificate for domoticz or urls like:
+```html
+https://dzga.noip.com/domoticz/ --> Domoticz UI
+https://dzga.noip.com/assistant/settings --Dzga UI
+```
+For action on google will be:
+```
+https://dzga.noip.com/assistant/smarthome
+https://dzga.noip.com/assistant/oauth
+https://dzga.noip.com/assistant/token
+```
+In /etc/nginx/site-enable/default change location / {} to:
+```bash
+location /domoticz {
+      rewrite ^/domoticz/?(.*) /$1 break;
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Scheme $scheme; 
+      proxy_pass http://localhost:8080; # Ip no to domoticz
+      proxy_read_timeout  90;
+}
+location /assistant {
+      rewrite ^/assistant/?(.*) /$1 break;
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Scheme $scheme;
+      proxy_pass https://localhost:3030; # Ip to dzga
+      proxy_read_timeout  90;
+}
+```
