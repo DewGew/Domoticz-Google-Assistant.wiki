@@ -11,13 +11,15 @@ Use your own domain or register dynamic DNS service like https://www.noip.com/.
 
 Please make sure that your domain name was entered correctly and the DNS A/AAAA record for that domain contain the right IP address.
 
-_Change all **dzga.noip.com** below to match your address_
-
+Before we go any further, let’s back up our current configuration file:
+```bash
+sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/default.bak
+```
 ### Open ports in your router
 Assign port 443 and port 80 to nginx server in your router.
 
 ### Configuration
-Once NGINX is installed you will need to modify the configuration file. For Debian Linux the config is located at /etc/nginx/sites-enabled/default
+Once NGINX is installed you will need to modify the configuration file. For Debian Linux the config is located at /etc/nginx/sites-enabled/default. _Change all **dzga.noip.com** below to match your address_
 ```bash
 server {
     listen 80;
