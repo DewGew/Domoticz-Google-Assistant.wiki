@@ -71,6 +71,11 @@ Below you can choose between creating a self signed certificate useful if you do
 sudo mkdir /etc/nginx/ssl
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
 ```
+Change in /etc/nginx/sites-enabled/default:
+```bash
+ssl_certificate /etc/nginx/ssl/nginx.crt;
+ssl_certificate_key /etc/nginx/ssl/nginx.key;
+```
 ### To obtain a Let's Encrypt CA signed certificate: 
 Install certbot, a client to obtain signed ssl certificates for your domain.
 ```bash
@@ -80,6 +85,16 @@ Run the following command:
 ```bash
 sudo certbot certonly --standalone -d dzga.noip.com -d dzga.noip.com
 #change to match your address
+```
+Change in /etc/nginx/sites-enabled/default:
+```bash
+ssl_certificate /etc/letsencrypt/live/dzga.noip.com/fullchain.pem;
+#change to match your address
+ssl_certificate_key /etc/letsencrypt/live/dzga.noip.com/privkey.pem;
+#change to match your address
+```
+Then restart nginx
+```bash
 sudo service nginx restart
 ```
 Now you should reach your dzga at https://dzga.noip.com/settings
