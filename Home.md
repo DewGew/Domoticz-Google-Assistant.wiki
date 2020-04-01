@@ -25,6 +25,6 @@ Please feel free to modify it, extend and improve
 * [Update](6.-Update)
 * [Stream Camera to chromecast](7.-Stream-camera-to-chromecast)
 * [Useful commands](8.-Useful-commands)
-* [Run dzga as service](9.-Run-as-service-for-autorun-at-startup)
-* [DZGA with Docker](DZGA-with-Docker)
+* [Run Domoticz-Google-Assistant as service](9.-Run-as-service-for-autorun-at-startup)
+* [Domoticz-Google-Assistant with Docker](DZGA-with-Docker)
 * [NGINX reverse proxy](Nginx-reverse-proxy)
