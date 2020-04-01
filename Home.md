@@ -26,5 +26,5 @@ Please feel free to modify it, extend and improve
 * [Stream Camera to chromecast](7.-Stream-camera-to-chromecast)
 * [Useful commands](8.-Useful-commands)
 * [Run dzga as service](9.-Run-as-service-for-autorun-at-startup)
-* [DZGA Docker](DZGA-with-Docker)
+* [DZGA with Docker](DZGA-with-Docker)
 * [NGINX reverse proxy](Nginx-reverse-proxy)
