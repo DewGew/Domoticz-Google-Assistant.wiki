@@ -12,7 +12,7 @@ Required:
 - Make local deployment available trough HTTPS with valid certificate with one below:
     - SSL with own domain or dynamic DNS, require ssl key and ssl certficate
     - Use ngrok for a secure SSL tunnel with valid public HTTPS URL
-    - Configure reverse proxy with valid certificate using Lets Encrypt
+    - Configure [reverse proxy](Nginx-reverse-proxy) with valid certificate using Lets Encrypt
 
 Please feel free to modify it, extend and improve
 
@@ -26,3 +26,4 @@ Please feel free to modify it, extend and improve
 * [Stream Camera to chromecast](7.-Stream-camera-to-chromecast)
 * [Useful commands](8.-Useful-commands)
 * [Run dzga as service](9.-Run-as-service-for-autorun-at-startup)
+* [NGINX reverse proxy](Nginx-reverse-proxy)
