@@ -6,3 +6,4 @@ git reset --hard
 git pull
 git checkout beta
 ```
+Last restart Domoticz-Google-Assistant
