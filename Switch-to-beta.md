@@ -8,8 +8,8 @@ git checkout beta
 ```
 Install pip requirements
 ```
-cd /home/$USER/Domoticz-Google-Assistant
-source env/bin/activate
-pip install -r requirements/pip-requirements.txt
+cd /home/$USER
+source Domoticz-Google-Assistant/env/bin/activate
+pip install -r Domoticz-Google-Assistant/requirements/pip-requirements.txt
 ```
 Last restart Domoticz-Google-Assistant
