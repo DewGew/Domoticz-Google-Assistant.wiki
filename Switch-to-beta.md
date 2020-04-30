@@ -13,3 +13,5 @@ source Domoticz-Google-Assistant/env/bin/activate
 pip install -r Domoticz-Google-Assistant/requirements/pip-requirements.txt
 ```
 Last restart Domoticz-Google-Assistant
+
+`sudo systemctl restart dzga`
