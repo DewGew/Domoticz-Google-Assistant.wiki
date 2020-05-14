@@ -1,4 +1,4 @@
-### Docker on Ubuntu/Raspberry Pi
+### Docker on Ubuntu
 
 **[Docker compose](https://docs.docker.com/compose/install/) is required**
 
