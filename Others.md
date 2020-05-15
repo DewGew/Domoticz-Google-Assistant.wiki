@@ -23,8 +23,8 @@ Configuration to check dzga process in monit
 Example:
 ```bash
 check process dzga  with pidfile /var/run/dzga.pid
-  start program = "systemctl start dzga" with timeout 60 seconds
-  stop program = "systemctl stop dzga"
+  start program = "bin/systemctl start dzga" with timeout 60 seconds
+  stop program = "bin/systemctl stop dzga"
   if failed host 127.0.0.1 port 3030 with timeout 30 seconds for 5 cycles then restart
   if 5 restarts within 5 cycles then timeout
 ```
