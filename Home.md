@@ -16,15 +16,3 @@ Required:
 
 Please feel free to modify it, extend and improve
 
-
-* [Installation](1.-Installation)
-* [Configuration](2.-Configuration)
-* [Setup Actions on Google](3.-Setup-Actions-on-Google)
-* [Connect to Google home](4.-Connect-smart-home-devices-to-your-Google-Home-device)
-* [Share devices](5.-Share-devices)
-* [Update](Update)
-* [Stream Camera to chromecast](Stream-camera-to-chromecast)
-* [Useful commands](Useful-commands)
-* [Run Domoticz-Google-Assistant as service](Run-as-service-for-autorun-at-startup)
-* [Domoticz-Google-Assistant with Docker](DZGA-with-Docker)
-* [NGINX reverse proxy](Nginx-reverse-proxy)
