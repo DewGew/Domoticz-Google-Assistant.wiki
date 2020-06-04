@@ -31,7 +31,7 @@ Stream front door camera to TV.
 
 Selector switch:
 >**User:** Activate [Level Name] on living room light.  
->**Google Assistant:** Activates [Level Name] on living room light?
+>**Google Assistant:** Activates [Level Name] on living room light.
 
 Timer (Domoticz above version 2020.1.11804 and dzVents script):
 >**User:** Turn on living room light for 5 minutes.  
