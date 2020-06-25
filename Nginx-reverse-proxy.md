@@ -61,23 +61,13 @@ Restart server
 ```
 sudo service nginx restart
 ```
-## Obtaining a SSL certificate 
+## Obtaining a SSL certificate
 Your OS may or may not ship with openssl preinstalled. In the case it doesn't, simply install openssl using your package manager of choice. eg: 
 ```bash
 sudo apt-get install openssl
 ```
-Below you can choose between creating a self signed certificate useful if you do not have a fqdn (fully qualified domain name), or if you by chance do have a fqdn you can use certbot to obtain a Let's Encrypt CA signed certificate.
+Now use certbot to obtain a Let's Encrypt CA signed certificate. Self signed certificate will not work with Google Assistant.
 
-### To create a self signed certificate:
-```bash
-sudo mkdir /etc/nginx/ssl
-sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
-```
-Change in /etc/nginx/sites-enabled/default:
-```bash
-ssl_certificate /etc/nginx/ssl/nginx.crt;
-ssl_certificate_key /etc/nginx/ssl/nginx.key;
-```
 ### To obtain a Let's Encrypt CA signed certificate: 
 Install certbot, a client to obtain signed ssl certificates for your domain.
 ```bash
