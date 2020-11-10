@@ -22,7 +22,7 @@ ffmpeg -rtsp_transport tcp -i rtsp://admin:123456@192.168.0.218/live/ch1 \
 In config:
 ```python
 Camera_Stream:
-  Enabled: false
+  Enabled: true
   Cameras:
     Idx:
       - '123'
