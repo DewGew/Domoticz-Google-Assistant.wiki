@@ -18,14 +18,20 @@ docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml st
 ```
 Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
 
-### Docker on Raspberry Pi (arm32v6)
+### Docker on Raspberry Pi
 
 **[Docker compose](https://docs.docker.com/compose/install/) is required**
 
-Just open a terminal window and execute this command.
+Just open a terminal window and execute this command.(arm32v6)
 ```
 cd /home/${USER}
 git clone https://github.com/DewGew/Domoticz-Google-Assistant -b arm32v6 --single-branch
+docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
+```
+or (arm64v8)
+```
+cd /home/${USER}
+git clone https://github.com/DewGew/Domoticz-Google-Assistant -b arm64v8 --single-branch
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
 ```
 After a few min dzga UI is reachable.
