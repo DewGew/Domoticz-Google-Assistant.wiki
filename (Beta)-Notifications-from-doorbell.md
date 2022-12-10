@@ -12,6 +12,6 @@ Goto to your doorbell device. In description if needed put:
 `devicetype = Doorbell`
 `</voicecontrol>`
 
-* under notifications put: entity_id|$value – eg. Light123|$value
+* under notifications put: entity_id|$value – eg. Light123|$value, you can find entity_id in dzga settings in devices tab
 * enable the http toggle (disable the rest)
 * In Google home app, sync your devices, then select the new doorbell device, enable notifications and make sure it's in your Google 'Home'
