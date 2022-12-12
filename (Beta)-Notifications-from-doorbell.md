@@ -6,7 +6,7 @@ In Domoticz – under Settings>Notifications:
 * In the HEADER data box put: Authorization: Bearer  [YOURAUTHTOKEN]  
 _You can find your authToken in dzga settings under Advanced Settings_
 
-Goto to your doorbell device. In description if needed put:
+If needed goto to your doorbell device.(if not entity id is DoorbelXXX) in description put:
 
 `<voicecontrol>`
 `devicetype = Doorbell`
