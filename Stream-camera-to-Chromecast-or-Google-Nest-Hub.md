@@ -1,7 +1,7 @@
 Stream security camera to chromecast. Supports hls, dash, smooth streaming, Progressive MP4 urls. More info: https://developers.google.com/actions/smarthome/traits/camerastream#video-formats. You need a to convert your video url to one of above. Try with ffmpeg or with a surveillance software system. Try out http://shinobi.video.  
 In domoticz you need to attach a switch to your camera (create a switch then in Settings/Camera, add the switch to the camera)
 
-(Beta) If its a doorbell camera you can add devicetype = Doorbell into voicecontrol tags or in config.yaml under Device_Config add devicetype: Doorbell.
+If its a doorbell camera you can add devicetype = Doorbell into voicecontrol tags or in config.yaml under Device_Config add devicetype: Doorbell.
 
 Example convert rtsp to hls or mp4 using ffmpeg:
 ```
