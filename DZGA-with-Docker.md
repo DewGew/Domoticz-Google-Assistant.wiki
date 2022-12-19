@@ -44,7 +44,7 @@ docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml st
 ```
 Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
 
-## Docker on synology
+### Docker on synology
 
 SSH onto your synology & login as user
 ```bash
@@ -74,7 +74,7 @@ docker-compose -f /volume1/${USER}/Domoticz-Google-Assistant/docker-compose.yaml
 ```
 Docker container will read the config files in /volume1/${USER}/Domoticz-Google-Assistant/Config folder
 
-## docker-compose.yaml
+### docker-compose.yaml
 ```
 version: '3'
 services:
@@ -92,7 +92,7 @@ services:
       - /etc/localtime:/etc/localtime:ro
     restart: unless-stopped
 ```
-## General docker-compose.yml for Ansible:
+### General docker-compose.yml for Ansible:
 ```
 ---
 - hosts: all
