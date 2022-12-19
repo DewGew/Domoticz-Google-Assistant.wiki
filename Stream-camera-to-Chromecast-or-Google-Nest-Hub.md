@@ -3,7 +3,7 @@ In domoticz you need to attach a switch to your camera (create a switch then in 
 
 If its a doorbell camera you can if needed add:
 ```html
-<voicecontrolZ
+<voicecontrol>
 devicetype = Doorbell
 </voicecontrol>
 ```
