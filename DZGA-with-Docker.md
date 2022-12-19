@@ -1,4 +1,4 @@
-### Docker on Ubuntu (amd64)
+## Docker on Ubuntu (amd64)
 
 **[Docker compose](https://docs.docker.com/compose/install/) is required**
 
@@ -18,7 +18,7 @@ docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml st
 ```
 Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
 
-### Docker on Raspberry Pi
+## Docker on Raspberry Pi
 
 **[Docker compose](https://docs.docker.com/compose/install/) is required**
 
@@ -44,7 +44,7 @@ docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml st
 ```
 Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
 
-### Docker on synology
+## Docker on synology
 
 SSH onto your synology & login as user
 ```bash
