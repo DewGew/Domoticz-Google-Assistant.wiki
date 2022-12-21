@@ -16,3 +16,14 @@ Required:
 
 Please feel free to modify it, extend and improve
 
+### _Changes from beta V1.22.44!_
+_The hardcoded token is removed and is randomly genarated.  If you update to latest beta you need to reconnect in Google Home App:_
+- _On your mobile device, open the Google Home app._
+- _At the top left, tap Add (+)_
+- _Set up device_
+- _Works with Google._
+- _Select your device app e.g: "[test]Your Appname"_
+- _Search for new devices_
+
+_If you want to change token delete the hidden folder `token` from config folder. Restart dzga end reconnect in Google Home App like above._
+
