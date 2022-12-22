@@ -25,5 +25,5 @@ _The hardcoded token is removed and is randomly genarated.  If you update to lat
 - _Select your device app e.g: "[test]Your Appname"_
 - _Search for new devices_
 
-_If you want to change token delete the hidden folder `token` from config folder. Restart dzga end reconnect in Google Home App like above._
+_If you want to change token. Delete the hidden folder `token` from config folder. Restart dzga and reconnect in Google Home App like above._
 
