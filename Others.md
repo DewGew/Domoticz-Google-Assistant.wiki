@@ -16,7 +16,7 @@ Last restart Domoticz-Google-Assistant
 
 `sudo systemctl restart dzga`
 
-### Monit(dzga beta)
+### Monit
 
 Configuration to check dzga process in monit
  
