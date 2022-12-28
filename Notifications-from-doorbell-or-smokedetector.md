@@ -31,7 +31,7 @@ return {
 
 		if (item.active) then
             domoticz.openURL({
-				url = 'http://'..url..'/notification',
+				url = 'https://'..url..'/notification',
 				method = 'POST',
 				headers = {
 				    Authorization = 'Bearer '..token
