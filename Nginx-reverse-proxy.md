@@ -103,7 +103,7 @@ https://dzga.noip.com/assistant/smarthome
 https://dzga.noip.com/assistant/oauth
 https://dzga.noip.com/assistant/token
 ```
-In /etc/nginx/site-enable/default change location / {} to:
+In /etc/nginx/site-enabled/default change location / {} to:
 ```bash
 location /domoticz {
       rewrite ^/domoticz/?(.*) /$1 break;
