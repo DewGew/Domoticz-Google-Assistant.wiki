@@ -1,3 +1,4 @@
+## Voice Notification from Doorbell or Smokedetector
 In beta its possible to send voice notification when doorbell rings or smoke is detected. Using custom http action or a dzVents script.
 
 ### Custom Http notification
@@ -45,3 +46,28 @@ return {
 	end
 }
 ```
+## Chromecast Notification
+Subdirectory '/sound' contains mp3 sounds to play. Subfolder '/sound/cache' to contain the tts mp3 files.  
+Add `Chromecast_Name: 'Chromecast name/group'` to config.yaml to use notification    
+Usage speak text "http://dzgaserver:port/say?text-to-speak-sperated-by-minus/nl" (specify language after "/", "en" is default if none)  
+Usage play mp3 file "http://dzgaserver:port/play?doorbell1.mp3" (mp3 file in directory /sound)
+
+
+In Domoticz it is quite easy to handle with dzVents where you can check on device names and states.
+Here is an example on a virtual switch called "Speaker" :
+```lua
+return {
+   on = { devices = {'Speaker' },
+   },
+   execute = function(domoticz,device)
+     if device.state=="On" then
+       domoticz.openURL("http://192.168.178.178:8086/play?doorbell1.mp3")
+     else
+       msg ="Bonjour a tous/fr"
+       msg = string.gsub(msg, " ", "-")
+       domoticz.openURL("http://192.168.178.178:8086/say?"..msg)
+     end   
+  end
+}
+```
+if you want to check the return you can use os.execute('curl "URL"')  
