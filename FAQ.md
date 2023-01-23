@@ -57,5 +57,5 @@ Low_battery_limit: 0
   - Search for new devices
  
 **More help**
-- [Domoticz Forum](https://www.domoticz.com/forum/viewtopic.php?f=69&t=27244)
+- [Domoticz Forum](https://www.domoticz.com/forum/viewtopic.php?t=31869)
 - [![Discord](https://img.shields.io/discord/664815298284748830?label=Chat%20on%20Discord)](https://discordapp.com/invite/AmJV6AC)
