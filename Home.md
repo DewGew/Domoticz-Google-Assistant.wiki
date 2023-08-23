@@ -16,6 +16,10 @@ Required:
 
 Please feel free to modify it, extend and improve
 
+### _Important_
+_Since Domoticz has improved its security, you have to enable **Allow Basic Authentication over plain HTTP** in menu [Security](https://www.domoticz.com/wiki/Application_Settings#Light.2FSwitch_Protection) .   
+Its recomended to add a new user in Domoticz dedicated for DZGA and add devices to this user. See [User Management](https://www.domoticz.com/wiki/User_Management)._
+
 ### _Changes from beta V1.22.44!_
 _The hardcoded token is removed and is randomly genarated.  If you update to latest beta you need to reconnect in Google Home App:_
 - _On your mobile device, open the Google Home app._
