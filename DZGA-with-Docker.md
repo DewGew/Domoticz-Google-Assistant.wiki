@@ -1,37 +1,11 @@
-## Docker on Ubuntu (amd64)
+## Docker
 
 **[Docker compose](https://docs.docker.com/compose/install/) is required**
 
 Just open a terminal window and execute this command.
 ```
 cd /home/${USER}
-git clone https://github.com/DewGew/Domoticz-Google-Assistant -b docker --single-branch
-docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
-```
-After a few min dzga UI is reachable.
-
-Start/stop Domoticz-Google-Assistant docker server:
-
-```
-docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml start
-docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml stop
-```
-Docker container will read the config files in /home/${USER}/Domoticz-Google-Assistant/config folder
-
-## Docker on Raspberry Pi
-
-**[Docker compose](https://docs.docker.com/compose/install/) is required**
-
-Just open a terminal window and execute this command.(arm32v6)
-```
-cd /home/${USER}
-git clone https://github.com/DewGew/Domoticz-Google-Assistant -b arm32v6 --single-branch
-docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
-```
-or (arm64v8)
-```
-cd /home/${USER}
-git clone https://github.com/DewGew/Domoticz-Google-Assistant -b arm64v8 --single-branch
+git clone https://github.com/DewGew/Domoticz-Google-Assistant -b master --single-branch
 docker-compose -f /home/${USER}/Domoticz-Google-Assistant/docker-compose.yaml up -d
 ```
 After a few min dzga UI is reachable.
@@ -49,7 +23,7 @@ Docker container will read the config files in /home/${USER}/Domoticz-Google-Ass
 SSH onto your synology & login as user
 ```bash
 cd /volume1/${USER}/
-git clone https://github.com/DewGew/Domoticz-Google-Assistant -b docker --single-branch
+git clone https://github.com/DewGew/Domoticz-Google-Assistant -b master --single-branch
 ```
 Edit docker-compose.yaml:
 ```
