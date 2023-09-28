@@ -7,6 +7,7 @@ Standalone implementation. It means that you can put this server wherever you wa
 Based on Pawcio's script at [domoticz forum](https://www.domoticz.com/forum/viewtopic.php?f=69&t=27244)
 
 Required:
+- latest Domoticz stable 2023.2 or above.
 - public url
 - python >= 3.5
 - Make local deployment available trough HTTPS with valid certificate with one below:
